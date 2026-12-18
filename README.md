@@ -1,16 +1,13 @@
-## Hi there 👋
+### Olá, eu sou o Gabriel 👋
 
-<!--
-**glievana/glievana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sócio-fundador da **LM Soluções Tecnológicas**, onde cuido de produto e tecnologia.
 
-Here are some ideas to get you started:
+Hoje estou construindo o **Ciclo da Riqueza**, um aplicativo visual e interativo que ensina as pessoas a construir patrimônio, com integração ao Open Finance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Concluindo Análise e Desenvolvimento de Sistemas (FAM)
+- 🧠 Desenvolvo com apoio de inteligência artificial, do layout ao código
+- 📍 Embu das Artes, SP
+
+**Tecnologias:** JavaScript · Python · Supabase · HTML/CSS · Google Apps Script
+
+**Contato:** [LinkedIn](https://www.linkedin.com/in/lievanagabriel/)
